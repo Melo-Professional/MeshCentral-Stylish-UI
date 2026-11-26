@@ -4,6 +4,10 @@
   "compatibility": [
     {
       "stylishui": "3.3.7",
+      "meshcentral": "1.3.2"
+    },
+     {
+      "stylishui": "3.3.7",
       "meshcentral": "1.3.1"
     },
     {
